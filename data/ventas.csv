@@ -1,0 +1,11 @@
+id_venta,fecha,producto,categoria,cantidad,precio,cliente,region
+1,2024-01-05,Laptop,Electrónica,1,1200,Juan Pérez,CDMX
+2,2024-01-06,Mouse,Electrónica,2,25,Ana López,Jalisco
+3,2024-01-07,Escritorio,Muebles,1,300,Carlos Ruiz,CDMX
+4,2024-01-07,Silla,Muebles,4,80,Luis Méndez,Monterrey
+5,2024-01-08,Celular,Electrónica,2,800,María Torres,Puebla
+6,2024-01-09,Laptop,Electrónica,1,1150,Juan Pérez,CDMX
+7,2024-01-10,Silla,Muebles,3,75,Ana López,Jalisco
+8,2024-01-11,Monitor,Electrónica,2,200,Carlos Ruiz,Monterrey
+9,2024-01-12,Escritorio,Muebles,1,280,María Torres,Puebla
+10,2024-01-13,Celular,Electrónica,1,820,Luis Méndez,CDMX
